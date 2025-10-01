@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jaja0\\OneDrive\\Documentos\\Universidad Hispanoamericana\\3er Cuatri\\Programacion 2\\Tareas\\Progra2_Tarea_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29D7D9B6-0E20-49E0-AEF0-71A72CC6E6BC}|Progra2_Tarea_1\\Progra2_Tarea_1.csproj|c:\\users\\jaja0\\onedrive\\documentos\\universidad hispanoamericana\\3er cuatri\\programacion 2\\tareas\\progra2_tarea_1\\progra2_tarea_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D7D9B6-0E20-49E0-AEF0-71A72CC6E6BC}|Progra2_Tarea_1\\Progra2_Tarea_1.csproj|solutionrelative:progra2_tarea_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jaja0\\OneDrive\\Documentos\\Universidad Hispanoamericana\\3er Cuatri\\Programacion 2\\Tareas\\Progra2_Tarea_1\\Progra2_Tarea_1\\Program.cs",
+              "RelativeDocumentMoniker": "Progra2_Tarea_1\\Program.cs",
+              "ToolTip": "C:\\Users\\jaja0\\OneDrive\\Documentos\\Universidad Hispanoamericana\\3er Cuatri\\Programacion 2\\Tareas\\Progra2_Tarea_1\\Progra2_Tarea_1\\Program.cs",
+              "RelativeToolTip": "Progra2_Tarea_1\\Program.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAqwI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T19:21:30.787Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

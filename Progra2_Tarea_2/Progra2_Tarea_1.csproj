@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="C:\Users\jaja0\OneDrive\Documentos\Universidad Hispanoamericana\3er Cuatri\Programacion 2\Tareas\Progra2_Tarea2\Progra2_Tarea2.sln" Link="Progra2_Tarea2.sln" />
+  </ItemGroup>
+
+</Project>
